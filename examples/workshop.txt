@@ -1,0 +1,8 @@
+# A preventive-maintenance window. Reading: stock part quantity / job id priority part=quantity.
+stock belt 2
+stock filter 2
+stock seal 1
+job compressor 9 belt=2 seal=1
+job air_handler 6 belt=1 filter=1
+job extractor 6 belt=1 filter=1
+job old_pump 4 seal=2
